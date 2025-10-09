@@ -9,7 +9,7 @@ The original implementation was in **R**, and this version converts the workflow
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/patroldenominators.git
+git clone git@github.com:JuliaHealeyParera/patroldenominators.git
 
 cd patroldenominators
 ```
